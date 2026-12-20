@@ -1,11 +1,11 @@
 <p align="center">
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="./assets/fathom-hero-dark.svg">
-  <img alt="Glory Fie Meneses: GitHub profile. Cinematic title card: the camera descends onto a reef grown from the last 52 weeks of contributions, fish named after featured repositories swim past, and a depth gauge settles at 134 metres, the sunlit zone." src="./assets/fathom-hero-light.svg" width="100%">
+  <img alt="Glory Fie B. Meneses: GitHub profile. Cinematic title card: the camera descends onto a reef grown from the last 52 weeks of contributions, fish named after featured repositories swim past, and a depth gauge settles at 138 metres, the sunlit zone." src="./assets/fathom-hero-light.svg" width="100%">
 </picture>
 </p>
 
-<p align="center"><b>Glory Fie Meneses</b></p>
+<p align="center"><b>Glory Fie B. Meneses</b></p>
 <p align="center"><a href="mailto:g.meneses.545673@umindanao.edu.ph"><img src="./assets/links/email.svg" alt="g.meneses.545673@umindanao.edu.ph" height="28"></a></p>
 
 #### Dive log
@@ -13,14 +13,14 @@
 <p align="center">
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="./assets/fathom-log-dark.svg">
-  <img alt="The last 365 days as a dive: 134 metres down at one metre per contribution, reaching the sunlit zone. 46 active days, longest streak 4 days, longest break 47 days, 1 followers, 0 stars, 1 year on GitHub. Languages: Java 100%." src="./assets/fathom-log-light.svg" width="100%">
+  <img alt="The last 365 days as a dive: 138 metres down at one metre per contribution, reaching the sunlit zone. 46 active days, longest streak 4 days, longest break 47 days, 1 followers, 0 stars, 1 year on GitHub. Languages: Java 100%." src="./assets/fathom-log-light.svg" width="100%">
 </picture>
 </p>
 
 <details>
 <summary><sub>Reading the dive log</sub></summary>
 
-- **Depth:** one metre per contribution in the last 12 months. 134 m puts you in the sunlit zone. The zones are the ocean’s real ones: sunlit to 200 m, twilight to 1,000 m, midnight to 4,000 m, abyssal to 6,000 m and hadal below that, down to the Challenger Deep at 10,935 m.
+- **Depth:** one metre per contribution in the last 12 months. 138 m puts you in the sunlit zone. The zones are the ocean’s real ones: sunlit to 200 m, twilight to 1,000 m, midnight to 4,000 m, abyssal to 6,000 m and hadal below that, down to the Challenger Deep at 10,935 m.
 - **The descent:** your year as one dive, left to right. The line drops as contributions add up and runs flat through breaks. Each bubble is an active day; bigger bubbles are busier days.
 - **Logbook:** bottom time is active days, longest dive is the longest streak, safety stop is the longest break, visibility is followers, treasure is stars, and time in the water is years on GitHub.
 - **Species spotted:** language share by bytes across public repositories. The Latin is made up.

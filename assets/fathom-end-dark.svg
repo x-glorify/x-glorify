@@ -45,7 +45,7 @@
   <text class="fade" style="animation-delay:.25s" x="520" y="44" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="11" letter-spacing="2.4" fill="#8fb3c4">SURFACED  ·  1 YEAR IN THE WATER</text>
   <g clip-path="url(#air)"><text class="surface" x="520" y="104" textLength="483" lengthAdjust="spacingAndGlyphs" font-family="'Iowan Old Style', 'Palatino Linotype', Palatino, 'Book Antiqua', Georgia, serif" font-size="50" fill="#ecfbff">Thanks for diving in.</text></g>
   <text class="fade" style="animation-delay:1.3s" x="520" y="172" font-family="'Iowan Old Style', 'Palatino Linotype', Palatino, 'Book Antiqua', Georgia, serif" font-style="italic" font-size="18" fill="#ecfbff" fill-opacity=".9">The water’s fine. Come say hi.</text>
-  <text class="fade" style="animation-delay:1.6s" x="520" y="214" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="10.5" letter-spacing="2" fill="#8fb3c4" fill-opacity="1">@X-GLORIFY  ·  134 M  ·  SUNLIT ZONE</text>
+  <text class="fade" style="animation-delay:1.6s" x="520" y="214" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="10.5" letter-spacing="2" fill="#8fb3c4" fill-opacity="1">@X-GLORIFY  ·  138 M  ·  SUNLIT ZONE</text>
   <rect class="fob" width="1200" height="260" fill="#050f1b" opacity="0"/>
 </g>
 <rect x="0.5" y="0.5" width="1199" height="259" rx="14" fill="none" stroke="#ecfbff" stroke-opacity=".1"/>
